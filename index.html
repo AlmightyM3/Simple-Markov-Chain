@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width">
+        <title>Markov chain</title>
+        <link href="style.css" rel="stylesheet" type="text/css" />
+    </head>
+
+    <body>
+        <h1>Markov chain</h1>
+        <div>
+            <p>Enter the training data: <p>
+            <textarea id="in" rows="8" cols="80" placeholder="Type text here..."></textarea>    
+        </div>
+        <div>
+            <p>Enter size of the context window: </p>
+            <input id="size" type="number" min="1" max="3" step="1">
+        </div>
+        <br>
+        <button id="generate">Generate</button> 
+        <p id="out">text</p>
+
+        <script src="script.js"></script>
+
+    </body>
+
+</html>
