@@ -1,6 +1,7 @@
 let inputText = document.getElementById("in");
 let outputText = document.getElementById("out");
 let inputSize = document.getElementById("size");
+let outputLength = document.getElementById("length");
 
 document.getElementById("generate").addEventListener('click', function() {
     let starts = [];
@@ -17,8 +18,8 @@ document.getElementById("generate").addEventListener('click', function() {
         }
     });
 
-    let genText = [starts[Math.floor(Math.random()*starts.length)]];
-    for (let i = 0; i < 10; i++) {
+    let genText = starts[Math.floor(Math.random()*starts.length)].split(" ");
+    for (let i = 0; i < outputLength.value; i++) {
         let previous = genText.slice(genText.length-inputSize.value, genText.length).join(" ");
         if (!(previous in probabilities)) break;
         genText.push(probabilities[previous][Math.floor(Math.random()*probabilities[previous].length)]);
