@@ -4,6 +4,8 @@ let inputSize = document.getElementById("size");
 let outputLength = document.getElementById("length");
 
 document.getElementById("generate").addEventListener('click', function() {
+    if (inputSize.value == "") inputSize.value = 1;
+    if (outputLength.value == "") outputLength.value = 10;
     let starts = [];
     let probabilities = {};
     inputText.value.toLowerCase().split(/\r?\n/).filter(item => item !== "").forEach(line => {
